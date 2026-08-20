@@ -1,0 +1,15 @@
+{
+  "short_name": "S EVENTS",
+  "name": "S EVENTS — Luxury Event & Wedding Management",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#080808",
+  "theme_color": "#D4AF37",
+  "display": "standalone"
+}

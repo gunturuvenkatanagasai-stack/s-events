@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-obsidian-950 text-ivory-100 font-sans selection:bg-gold-500 selection:text-obsidian-900 transition-colors duration-300;
+  }
+}
+
+/* Custom Luxury Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E8C766;
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+.animate-slideUp {
+  animation: slideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Theme Mode Palette Overrides */
+html.theme-light body {
+  background-color: #F8F3E8 !important;
+  color: #121212 !important;
+}
+html.theme-light .bg-obsidian-950 {
+  background-color: #F4EFE6 !important;
+}
+html.theme-light .bg-obsidian-900 {
+  background-color: #FFFFFF !important;
+  color: #121212 !important;
+}
+html.theme-light .bg-obsidian-800 {
+  background-color: #FAF6EF !important;
+  color: #121212 !important;
+}
+html.theme-light .text-ivory-100 {
+  color: #121212 !important;
+}
+
+html.theme-gold body {
+  background-color: #161208 !important;
+  color: #F8F3E8 !important;
+}
+html.theme-gold .bg-obsidian-950 {
+  background-color: #1B160A !important;
+}
+html.theme-gold .bg-obsidian-900 {
+  background-color: #241D0D !important;
+}
+html.theme-gold .bg-obsidian-800 {
+  background-color: #2E2511 !important;
+}
+
+html.theme-velvet body {
+  background-color: #180608 !important;
+  color: #F8F3E8 !important;
+}
+html.theme-velvet .bg-obsidian-950 {
+  background-color: #1F080B !important;
+}
+html.theme-velvet .bg-obsidian-900 {
+  background-color: #290A0E !important;
+}
+html.theme-velvet .bg-obsidian-800 {
+  background-color: #380E14 !important;
+}
